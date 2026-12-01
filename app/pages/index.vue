@@ -36,13 +36,13 @@ useHead({
 });
 
 useSeoMeta({
-    title: 'Vlad Horobets — Senior Front-End Developer',
-    description: 'Senior Front-End Developer specializing in Vue.js and Nuxt. Building scalable, high-performance web applications with 6+ years of experience.',
-    ogTitle: 'Vlad Horobets — Senior Front-End Developer',
-    ogDescription: 'Senior Front-End Developer specializing in Vue.js and Nuxt.',
+    title: 'Vlad Horobets — Fullstack Developer',
+    description: 'Fullstack Developer specializing in Vue.js, Nuxt, React, Next, Node, Express, Nest. Building scalable, high-performance web applications with 6+ years of experience.',
+    ogTitle: 'Vlad Horobets — Fullstack Developer',
+    ogDescription: 'Fullstack Developer specializing in Vue.js, Nuxt, React, Next, Node, Express, Nest',
     ogType: 'website',
     twitterCard: 'summary_large_image',
-    twitterTitle: 'Vlad Horobets — Senior Front-End Developer',
-    twitterDescription: 'Senior Front-End Developer specializing in Vue.js and Nuxt.',
+    twitterTitle: 'Vlad Horobets — Fullstack Developer',
+    twitterDescription: 'Fullstack Developer specializing in Vue.js, Nuxt, React, Next, Node, Express, Nest.',
 });
 </script>

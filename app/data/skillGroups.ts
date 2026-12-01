@@ -6,6 +6,8 @@ export const skillGroups: TSkillGroup[] = [
     skills: [
       { name: "Vue 2/3" },
       { name: "Nuxt 3/4" },
+      { name: "React.js" },
+      { name: "Next.js" },
       { name: "TypeScript" },
       { name: "Pinia" },
       { name: "Tailwind CSS" },
@@ -16,8 +18,10 @@ export const skillGroups: TSkillGroup[] = [
     skills: [
       { name: "Node.js" },
       { name: "Express.js" },
+      { name: "Nest.js" },
       { name: "Websockets" },
       { name: "MongoDB" },
+      { name: "PostgreSQL" },
       { name: "REST APIs" },
     ],
   },
